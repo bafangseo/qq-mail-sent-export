@@ -1,0 +1,24 @@
+# 导出物（含个人通信内容，绝不入库）
+out/
+attachments_raw/
+mails/
+attachments/
+*.eml
+*.zip
+
+# 生成的文件
+邮件索引.md
+已发送邮件合集.md
+说明.md
+emails.json
+att_manifest.json
+att_map.json
+dl_result.json
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.idea/
+.vscode/
